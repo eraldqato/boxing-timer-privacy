@@ -4,7 +4,7 @@ title: Privacy Policy – Boxing Timer
 
 # Privacy Policy – Boxing Timer
 
-*Last updated: 9 December 2026*
+*Last updated: 8 December 2026*
 
 Boxing Timer ("the app") is published by Erald Qato, an individual developer based in Italy ("I", "me"). This policy explains what data is processed when you use the app.
 
@@ -77,7 +77,7 @@ If this policy changes, the new version will be published on this page with an u
 
 # Informativa sulla privacy – Boxing Timer
 
-*Ultimo aggiornamento: 9 dicembre 2026*
+*Ultimo aggiornamento: 8 dicembre 2026*
 
 Boxing Timer ("l'app") è pubblicata da Erald Qato, sviluppatore individuale con sede in Italia. Questa informativa spiega quali dati vengono trattati quando usi l'app.
 
