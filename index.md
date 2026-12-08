@@ -4,7 +4,7 @@ title: Privacy Policy – Boxing Timer
 
 # Privacy Policy – Boxing Timer
 
-*Last updated: 8 December 2026*
+*Last updated: 9 December 2026*
 
 Boxing Timer ("the app") is published by Erald Qato, an individual developer based in Italy ("I", "me"). This policy explains what data is processed when you use the app.
 
@@ -46,6 +46,12 @@ The legal basis for processing for advertising is your consent (Art. 6(1)(a) GDP
 
 "Pro" is a one-time purchase that removes ads and unlocks extra features. The payment is processed entirely by Google Play (or by Apple on iOS) under their own privacy policies. The app only receives confirmation that the purchase is valid and stores it on your device. I do not receive your name, email address or payment details.
 
+## Sharing a timer and ratings
+
+If you choose to share a timer, the app creates a link that contains only that timer's name and durations, and passes it to the app you pick (for example a messaging app) or shows it as a QR code. Nothing is sent to me. The link opens a web page hosted on GitHub Pages that shows the timer and opens the app; like any website, GitHub may record technical data such as the visitor's IP address (see the [GitHub Privacy Statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement)).
+
+After a few completed workouts the app may ask you to rate it. The rating window is provided by Google Play; I only see what you choose to publish on the store.
+
 ## Permissions
 
 - **Notifications**: to show the running timer in the notification area and on the lock screen.
@@ -71,7 +77,7 @@ If this policy changes, the new version will be published on this page with an u
 
 # Informativa sulla privacy – Boxing Timer
 
-*Ultimo aggiornamento: 8 dicembre 2026*
+*Ultimo aggiornamento: 9 dicembre 2026*
 
 Boxing Timer ("l'app") è pubblicata da Erald Qato, sviluppatore individuale con sede in Italia. Questa informativa spiega quali dati vengono trattati quando usi l'app.
 
@@ -112,6 +118,12 @@ La base giuridica del trattamento a fini pubblicitari è il tuo consenso (art. 6
 ## Acquisti
 
 "Pro" è un acquisto una tantum che rimuove la pubblicità e sblocca funzioni aggiuntive. Il pagamento è gestito interamente da Google Play (o da Apple su iOS) secondo le rispettive informative. L'app riceve solo la conferma che l'acquisto è valido e la salva sul dispositivo. Non ricevo il tuo nome, il tuo indirizzo email né i dati di pagamento.
+
+## Condivisione di un timer e valutazioni
+
+Se scegli di condividere un timer, l'app crea un link che contiene solo il nome e le durate di quel timer e lo passa all'app che scegli (per esempio un'app di messaggi) oppure lo mostra come codice QR. A me non viene inviato nulla. Il link apre una pagina web ospitata su GitHub Pages che mostra il timer e apre l'app; come ogni sito, GitHub può registrare dati tecnici come l'indirizzo IP di chi la visita (vedi l'[informativa sulla privacy di GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement)).
+
+Dopo alcuni allenamenti completati l'app può chiederti di valutarla. La finestra di valutazione è fornita da Google Play; io vedo solo ciò che scegli di pubblicare sullo store.
 
 ## Autorizzazioni
 
